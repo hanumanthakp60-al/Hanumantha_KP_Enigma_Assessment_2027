@@ -1,0 +1,27 @@
+# Proposed validation configuration
+# For assessment and validation only
+# Not approved for production use
+
+pipeline_version: 2.3.1-validation
+reference: GRCh38
+targets: panel_targets.bed
+
+alignment:
+  aligner: bwa-mem
+  min_mapping_quality: 20
+
+variant_calling:
+  caller: vardict
+  min_base_quality: 25
+
+filters:
+  min_depth: 100
+  min_alt_reads: 8
+  min_vaf: 0.05
+  strand_bias_max: 0.95
+  germline_filter: true
+  population_db: gnomad_v4_af_gt_0.01.vcf.gz
+
+reporting:
+  report_filtered: true
+  output: validation_variants.tsv

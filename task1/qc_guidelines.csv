@@ -1,0 +1,11 @@
+metric,rule,action_in_guideline
+mean_coverage_x,>= 100,If below: sequence more (top-up run)
+pct_target_bases_20x,>= 95,If below: sequence more (top-up run)
+duplication_rate_pct,<= 20 pass; 20-30 note; > 30 note 'high duplication',Release with a note if above 20
+median_insert_size_bp,180-350 expected,For information only
+contamination_pct,< 2,If 2 or above: hold
+reported_sex vs inferred_sex,must agree,If they differ: hold
+het_hom_ratio,no threshold,For information only
+pct_calls_vaf_0.05_0.20,no threshold,For information only
+est_library_size_million,no threshold,For information only
+(all of the above),every rule passes,Release

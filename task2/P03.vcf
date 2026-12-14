@@ -1,0 +1,15 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##contig=<ID=chr3,length=198295559>
+##contig=<ID=chr9,length=138394717>
+##contig=<ID=chr11,length=135086622>
+##contig=<ID=chr12,length=133275309>
+##contig=<ID=chr13,length=114364328>
+##contig=<ID=chr17,length=83257441>
+##contig=<ID=chrX,length=156040895>
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Read depth for each allele (reference first)">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Total read depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	P03
+chr3	37053562	.	A	G	806	PASS	.	GT:AD:DP	0/1:77,71:148
+chrX	31819974	.	G	A	578	PASS	.	GT:AD:DP	1/1:1,112:113

@@ -1,0 +1,7 @@
+Errors found in issued reports last quarter (summary from the quality team)
+
+1. A report gave the cDNA and protein change from a different transcript of the gene than the one named in the report. The clinician looked the change up on the named transcript and could not find it.
+
+2. A report showed an allele fraction copied from another patient's report in the same batch. It was noticed only when the patient was re-tested.
+
+Both reports were assembled by hand from the pipeline output.

@@ -1,0 +1,11 @@
+gene,chrom,pos_grch38,ref,alt,protein_change,certified_vaf_pct,issue,evidence,decision,recommended_action
+KRAS,chr12,25245350,C,T,p.G12D,33.0,No major issue,Observed VAF: 33.33%,PASS,No change required
+BRAF,chr7,140753336,A,T,p.V600E,10.5,No major issue,Observed VAF: 10.84%,PASS,No change required
+EGFR,chr7,55191822,T,G,p.L858R,15.0,No major issue,Observed VAF: 14.63%,PASS,No change required
+PIK3CA,chr3,179234297,A,G,p.H1047R,25.0,No major issue,Observed VAF: 24.12%,PASS,No change required
+NRAS,chr1,114713909,G,T,p.Q61K,12.5,No major issue,Observed VAF: 12.91%,PASS,No change required
+IDH1,chr2,208248388,C,T,p.R132H,30.0,No major issue,Observed VAF: 29.53%,PASS,No change required
+EGFR,chr7,55181378,C,T,p.T790M,5.0,Original VAF threshold was too high,Observed VAF: 5.33%,PASS at proposed 5% threshold,Use the proposed 5% threshold after further validation
+AKT1,chr14,104780214,C,T,p.E17K,6.5,Original VAF threshold was too high,Observed VAF: 6.10%,PASS at proposed 5% threshold,Use the proposed 5% threshold after further validation
+PIK3CA,chr3,179218303,G,A,p.E545K,8.0,Original VAF threshold was too high,Observed VAF: 7.57%,PASS at proposed 5% threshold,Use the proposed 5% threshold after further validation
+KIT,chr4,55599321,A,T,p.D816V,5.5,Certified position is outside the supplied KIT panel region,Mutation not found in positive control; position does not match KIT target region,NOT DETECTED,Check the certificate position and panel design

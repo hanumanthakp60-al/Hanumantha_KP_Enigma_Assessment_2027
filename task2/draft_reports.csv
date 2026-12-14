@@ -1,0 +1,8 @@
+report_id,patient_id,patient_sex,gene,transcript,cdna_change,protein_change,genome_build,chrom,pos,ref,alt,zygosity,allele_fraction_pct
+R1,P01,F,CDKN2A,NM_000077.5,c.281C>T,p.(Pro94Leu),GRCh38,chr9,21971120,G,A,heterozygous,48
+R2,P02,F,TP53,NM_000546.6,c.742C>T,p.(Arg248Trp),GRCh38,chr17,7674220,G,A,heterozygous,45
+R2,P02,F,BRCA2,NM_000059.4,c.6952C>T,p.(Arg2318Ter),GRCh38,chr13,32340301,C,T,heterozygous,49
+R3,P03,M,DMD,NM_004006.3,c.5899C>T,p.(Arg1967Ter),GRCh38,chrX,31819974,G,A,homozygous,99
+R4,P04,F,MLH1,NM_000249.4,c.1528C>T,p.(Gln510Ter),GRCh38,chr3,37067240,C,T,heterozygous,45
+R5,P05,M,MLL2,NM_003482.4,c.12844C>T,p.(Arg4282Ter),GRCh38,chr12,49040713,G,A,heterozygous,49
+R5,P05,M,ATM,NM_000051.4,c.6095G>T,p.(Arg2032Ile),GRCh38,chr11,108307911,G,T,heterozygous,47

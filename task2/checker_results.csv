@@ -1,0 +1,8 @@
+report_id,patient_id,gene_reported,approved_gene,decision,evidence
+R1,P01,CDKN2A,CDKN2A,BLOCK,"Transcript, cDNA or protein annotation does not match source"
+R2,P02,TP53,TP53,BLOCK,"Allele fraction mismatch: reported 45.0%, calculated 38.0%"
+R2,P02,BRCA2,BRCA2,PASS,All checks passed
+R3,P03,DMD,DMD,PASS,All checks passed
+R4,P04,MLH1,MLH1,BLOCK,"Variant not found at the reported position in patient VCF; Transcript, cDNA or protein annotation does not match source; Reported GRCh38 position: 37067240; expected position: 37025749; other build position: 37067240"
+R5,P05,MLL2,KMT2D,WARNING,Old gene symbol MLL2; approved symbol is KMT2D
+R5,P05,ATM,ATM,PASS,All checks passed
